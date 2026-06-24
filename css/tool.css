@@ -1,0 +1,316 @@
+
+body{
+  background-color: whitesmoke;
+  /* background-color: #cde4b5; */
+}
+
+
+/* Make active link green */
+ .navbar .nav-link.active {
+   color: yellow !important;
+
+  
+ 
+}
+nav.navbar.navbar-expand-lg.navbar-light.bg-light {
+    position: sticky !important;
+    top: 0px !important;
+    z-index: 1 !important;
+}
+img.logoo {
+    position: relative;
+    top: 29px;
+   height: 130px !important;
+   width: 150px !important;
+}
+div#navbarNavDropdown {
+    /* display: flex
+; */
+    position: relative;
+    top: 28px;
+    right: 131px;
+    font-size: 20px;
+}
+ /* Make hover links green */
+ .navbar .nav-link:hover,
+ .navbar .dropdown-item:hover {
+   color: yellow !important;
+ }
+ /* Optional: highlight dropdown toggle on hover */
+ .navbar .dropdown-toggle:hover {
+   color: yellow !important;
+ }
+
+ .logoo {
+   width: 125px !important;
+   height: 135px !important;
+ }
+
+ nav.navbar.navbar-expand-lg.navbar-light.bg-light {
+    height: 60px;
+}
+
+a.nav-link{
+  color: yellow !important;
+}
+/*=============== GOOGLE FONTS ===============*/
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap");
+
+/*=============== VARIABLES CSS ===============*/
+:root {
+  /*========== Colors ==========*/
+  /*Color mode HSL(hue, saturation, lightness)*/
+  --first-color: hsl(82, 60%, 28%);
+  --title-color: hsl(0, 0%, 15%);
+  --text-color: hsl(0, 0%, 35%);
+  --body-color: hsl(0, 0%, 95%);
+  --container-color: hsl(0, 0%, 100%);
+
+  /*========== Font and typography ==========*/
+  /*.5rem = 8px | 1rem = 16px ...*/
+  --body-font: "Poppins", sans-serif;
+  --h2-font-size: 1.25rem;
+  --small-font-size: .813rem;
+}
+
+/*========== Responsive typography ==========*/
+@media screen and (min-width: 1120px) {
+  :root {
+    --h2-font-size: 1.5rem;
+    --small-font-size: .875rem;
+  }
+}
+
+/*=============== BASE ===============*/
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: var(--body-font);
+  background-color: var(--body-color);
+  color: var(--text-color);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  
+}
+.container{
+    display: grid;
+    place-items: center;
+    margin-inline: 1.5rem;
+    padding-block: 5rem;
+    width: 1520px;
+
+}
+.card__container{
+    display: grid;
+    row-gap: -2rem;
+    gap: 5rem;
+}
+.card__article{
+    position: relative;
+    overflow: hidden;
+}
+
+.card__img{
+    width: 328px;
+    border-radius: 1.5rem;
+    gap: 6rem;
+    margin-left: 20px;
+    margin-right: 20px;
+
+}
+.card__data{
+    width: 280px;
+    background-color: var(--container-color);
+    padding: 1.5rem 2rem;
+    box-shadow: 0 8px 24px hsla(0, 0%, 0%, .15);
+    border-radius: 1rem;
+    position: absolute;
+    bottom: -9rem;
+    left: 0;
+    right: 0;
+    margin-inline: auto;
+    opacity: 0;
+    transition: opacity 1s 1s;
+    gap: 5rem;
+}
+.card__description{
+    display: block;
+    font-size: medium;
+    margin-bottom: .25rem;
+
+}
+
+.card__title{
+    font-size: medium;
+    font-weight: 500;
+    color: var(--title-color);
+    margin-bottom: .75rem;
+}
+.card__button{
+    text-decoration: none;
+    font-size: small;
+    font-weight: 500;
+    color: var(--first-color);
+
+}
+.card__button:hover{
+    text-decoration: underline;
+
+}
+.card__article:hover .card__data{
+    animation: show-data 1s forwards;
+    opacity: 1;
+
+}
+.card__article:hover{
+    animation: remove-overflow 2s forwards;
+
+
+}
+.card__article:not(:hover){
+    animation: show-overflow 2s forwards;
+}
+.card__article:not(:hover) .card__data{
+    animation: remove-data 1s forwards;
+}
+
+@keyframes show-data{
+    50%{
+        transform: translateY(-10rem);
+    }
+
+    100%{
+        transform: translateY(-7rem);
+    }
+}
+
+@keyframes remove-overflow{
+    to{
+        overflow: initials;
+    }
+}
+
+@keyframes remove-data{
+    0%{
+        transform: translateY(-7rem);
+    }
+    50%{
+        transform: translateY(-10rem);
+    }
+    100%{
+        transform: translateY(.5rem);
+    }
+}
+
+@keyframes show-overflow{
+    0%{
+       overflow:initial;
+       pointer-events: none;
+    
+    }
+    50%{
+        overflow: hidden;
+    }
+    100%{
+        transform: translateY(.5rem);
+    }
+}
+
+@media screen and (max-width: 340px){
+  .container{
+    margin-inline: 1rem;
+  }
+.card__data{
+  width: 250px;
+  padding: 1rem;
+
+}
+  
+}
+
+@media screen and (min-width: 768px){
+  .card__container{
+    grid-template-columns: repeat(2,1fr);
+    column-gap: 1.5rem;
+  }
+}
+
+
+@media screen and (min-width: 1120px){
+  .container{
+    height: 100vh;
+
+  }
+.card__container{
+  grid-template-columns: repeat(3,1fr);
+}
+  .card__img{
+    width: 348px;
+  }
+  .card__data{
+    width: 316px;
+    padding-inline: 2.5rem;
+  }
+}
+footer {
+  width: 100%;
+  background-color: #333;
+  margin-top: 140px;
+  color: #fff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+
+}
+
+.footer-left {
+  font-size: 18px;
+}
+
+.footer-right a {
+  color: #fff;
+  /* margin-left: 15px; */
+  font-size: 18px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-right a:hover {
+  color: #1da1f2;
+  /* Light blue hover */
+}
+
+@media (max-width: 600px) {
+  footer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-right {
+    margin-top: 10px;
+  }
+
+  .footer-right a {
+    margin: 0 0px;
+  }
+}
+
+@media (min-width: 1024px) AND (max-width: 1200px) {
+  .rowp {
+    font-size: 16px;
+  }
+}
+
+.box:hover h2 {
+  color: #fff;
+}

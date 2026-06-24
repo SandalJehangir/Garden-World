@@ -1,0 +1,124 @@
+body{
+  background-color: whitesmoke;
+  /* background-color: #cde4b5; */
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.navbar{}
+/* Make active link green */
+ .navbar .nav-link.active {
+   color: yellow !important;
+  
+ }
+
+ /* Make hover links green */
+ .navbar .nav-link:hover,
+ .navbar .dropdown-item:hover {
+   color: yellow !important;
+ }
+ /* Optional: highlight dropdown toggle on hover */
+ .navbar .dropdown-toggle:hover {
+   color: yellow !important;
+ }
+.logoo {
+   height: 130px !important;
+   width: 150px !important;
+ }
+
+ nav.navbar.navbar-expand-lg.navbar-light.bg-light {
+    height: 60px;
+}
+
+a.nav-link{
+  color: yellow !important;
+}
+h1{
+  margin-top: 50px;
+  text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #0c2e3d;
+}
+.container2{
+   display: flex; 
+    flex-direction: row;
+    width: 100%;
+    z-index: 0px;
+    height: 400px;
+    position: relative;
+    left: 10px;
+    right: 10px;
+    
+}
+.image_container{
+  width: 50%;
+  height: 100%;
+  border-radius: 10px;
+  margin-bottom: 35px;
+}
+.image_container img{
+  border-radius: 10px;
+}
+.column{
+  width: 50%;
+  height: 100%;
+  padding: 20px;
+  height: 400px;
+  margin: 35px;
+}
+.head2{
+  text-align: center;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: #0c2e3d;
+}
+.rowp{
+  text-align: justify;
+  color: #0c2e3d;
+  font-size: 18px;
+}
+footer {
+      background-color: #333;
+      margin-top: 40px;
+      color: #fff;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .footer-left {
+      font-size: 14px;
+    }
+
+    .footer-right a {
+      color: #fff;
+      margin-left: 15px;
+      font-size: 18px;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .footer-right a:hover {
+      color: #1da1f2; /* Light blue hover */
+    }
+
+    @media (max-width: 600px) {
+      footer {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .footer-right {
+        margin-top: 10px;
+      }
+
+      .footer-right a {
+        margin: 0 10px;
+      }
+    }
+.box:hover h2 {
+  color: #fff;
+}

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      /* background-image: url(images/Screenshot\ 2025-06-23\ 132459.jpg);
+      height: 100vh;
+      width: 100%; */
+      padding: 40px;
+    }
+
+    .cart-form {
+      max-width: 500px;
+      margin: auto;
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+      position: relative;
+    }
+
+    .cart-logo {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .cart-logo img {
+      width: 80px;
+      height: auto;
+    }
+
+    .cart-form h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #333;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      color: #444;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #28a745;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+
+    button:hover {
+      background-color: #218838;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="cart-form">
+    <div class="cart-logo">
+      <!-- You can replace the image URL with your own logo if needed -->
+      <img src="https://cdn-icons-png.flaticon.com/512/263/263142.png" alt="Shopping Cart Logo">
+    </div>
+
+    <h2>Add to Cart</h2>
+    <form>
+      <div class="form-group">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="contact">Contact Number:</label>
+        <input type="tel" id="contact" name="contact" placeholder="03XX-XXXXXXX" required>
+      </div>
+
+      <div class="form-group">
+        <label for="alternate">Alternate Number:</label>
+        <input type="tel" id="alternate" name="alternate" placeholder="Optional">
+      </div>
+
+      <div class="form-group">
+        <label for="address">Address:</label>
+        <textarea id="address" name="address" rows="3" placeholder="Delivery address" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email (required):</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="instructions">Special Instructions:</label>
+        <textarea id="instructions" name="instructions" rows="3"
+          placeholder="e.g., Please deliver after 5 PM"></textarea>
+      </div>
+
+      <a href="thanku.html" class="btn btn-primary">Buy Now</a>
+    </form>
+  </div>
+
+  <!-- Bootstrap JS Bundle (with Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
+</body>
+
+</html>
